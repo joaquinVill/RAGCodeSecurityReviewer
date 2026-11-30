@@ -6,3 +6,5 @@ frontend/dist/
 __pycache__/
 *.pyc
 .DS_Store
+/cwec_latest.xml.zip
+/mitre_cwe_rag.json
