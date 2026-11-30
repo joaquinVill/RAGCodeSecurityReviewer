@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "index_path": "create-embeddings/cwe_embeddings.json",
+  "source_documents_path": "cwe-extraction/cwe_documents.json",
+  "supported_cwe_ids": [
+    "CWE-22",
+    "CWE-78",
+    "CWE-89",
+    "CWE-94",
+    "CWE-502",
+    "CWE-798"
+  ],
+  "model": "qwen3-embedding:0.6b",
+  "endpoint": "http://localhost:11434",
+  "top_k": 3,
+  "timeout_ms": 120000,
+  "max_query_characters": 16000,
+  "query_format_version": "cwe-query-v1",
+  "query_instruction": "Retrieve CWE documentation relevant to the potential weakness described."
+}
