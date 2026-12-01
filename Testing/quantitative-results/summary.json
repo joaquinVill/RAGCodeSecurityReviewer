@@ -1,0 +1,657 @@
+{
+  "label": "local 14B results",
+  "overall": {
+    "planned": 40,
+    "attempted": 40,
+    "unattempted": 0,
+    "completed_valid": 31,
+    "inconclusive": 0,
+    "failed": 9,
+    "confusion": {
+      "TP": 14,
+      "TN": 11,
+      "FP": 5,
+      "FN": 1
+    },
+    "accuracy": 0.8064516129032258,
+    "precision": 0.7368421052631579,
+    "recall": 0.9333333333333333,
+    "f1": 0.8235294117647058,
+    "specificity": 0.6875,
+    "false_positive_rate": 0.3125,
+    "validated_report_coverage": 0.775,
+    "correct_binary_decision_rate_planned": 0.625,
+    "invalid_response_count": 6,
+    "timeout_count": 0,
+    "cwe_identification": {
+      "eligible_vulnerable": 21,
+      "expected_cwe_found": 14,
+      "correct_cwe_rate": 0.6666666666666666,
+      "wrong_cwe_detection": 0,
+      "missed_vulnerabilities": 1,
+      "additional_predicted_cwes": 1
+    },
+    "retrieval": {
+      "evaluated": 15,
+      "hit_at_1_count": 15,
+      "hit_at_1": 1,
+      "hit_at_3_count": 15,
+      "hit_at_3": 1,
+      "retrieved_but_not_identified": 1
+    },
+    "latency_ms": {
+      "count": 40,
+      "mean": 71231.325,
+      "median": 62839,
+      "p95": 120635,
+      "maximum": 149464,
+      "retrieval": null,
+      "inference": null
+    },
+    "observed_token_usage": null
+  },
+  "python_subset": {
+    "planned": 27,
+    "attempted": 27,
+    "unattempted": 0,
+    "completed_valid": 22,
+    "inconclusive": 0,
+    "failed": 5,
+    "confusion": {
+      "TP": 9,
+      "TN": 9,
+      "FP": 3,
+      "FN": 1
+    },
+    "accuracy": 0.8181818181818182,
+    "precision": 0.75,
+    "recall": 0.9,
+    "f1": 0.8181818181818182,
+    "specificity": 0.75,
+    "false_positive_rate": 0.25,
+    "validated_report_coverage": 0.8148148148148148,
+    "correct_binary_decision_rate_planned": 0.6666666666666666,
+    "invalid_response_count": 3,
+    "timeout_count": 0,
+    "cwe_identification": {
+      "eligible_vulnerable": 13,
+      "expected_cwe_found": 9,
+      "correct_cwe_rate": 0.6923076923076923,
+      "wrong_cwe_detection": 0,
+      "missed_vulnerabilities": 1,
+      "additional_predicted_cwes": 0
+    },
+    "retrieval": {
+      "evaluated": 10,
+      "hit_at_1_count": 10,
+      "hit_at_1": 1,
+      "hit_at_3_count": 10,
+      "hit_at_3": 1,
+      "retrieved_but_not_identified": 1
+    },
+    "latency_ms": {
+      "count": 27,
+      "mean": 67591.92592592593,
+      "median": 53234,
+      "p95": 120635,
+      "maximum": 149156,
+      "retrieval": null,
+      "inference": null
+    },
+    "observed_token_usage": null
+  },
+  "by_cwe": {
+    "CWE-22": {
+      "planned": 5,
+      "attempted": 5,
+      "unattempted": 0,
+      "completed_valid": 5,
+      "inconclusive": 0,
+      "failed": 0,
+      "confusion": {
+        "TP": 3,
+        "TN": 1,
+        "FP": 0,
+        "FN": 1
+      },
+      "accuracy": 0.8,
+      "precision": 1,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "specificity": 1,
+      "false_positive_rate": 0,
+      "validated_report_coverage": 1,
+      "correct_binary_decision_rate_planned": 0.8,
+      "invalid_response_count": 0,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 4,
+        "expected_cwe_found": 3,
+        "correct_cwe_rate": 0.75,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 1,
+        "additional_predicted_cwes": 0
+      },
+      "retrieval": {
+        "evaluated": 4,
+        "hit_at_1_count": 4,
+        "hit_at_1": 1,
+        "hit_at_3_count": 4,
+        "hit_at_3": 1,
+        "retrieved_but_not_identified": 1
+      },
+      "latency_ms": {
+        "count": 5,
+        "mean": 44950.6,
+        "median": 45407,
+        "p95": 50714,
+        "maximum": 50714,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    },
+    "CWE-78": {
+      "planned": 8,
+      "attempted": 8,
+      "unattempted": 0,
+      "completed_valid": 5,
+      "inconclusive": 0,
+      "failed": 3,
+      "confusion": {
+        "TP": 2,
+        "TN": 2,
+        "FP": 1,
+        "FN": 0
+      },
+      "accuracy": 0.8,
+      "precision": 0.6666666666666666,
+      "recall": 1,
+      "f1": 0.8,
+      "specificity": 0.6666666666666666,
+      "false_positive_rate": 0.3333333333333333,
+      "validated_report_coverage": 0.625,
+      "correct_binary_decision_rate_planned": 0.5,
+      "invalid_response_count": 1,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 4,
+        "expected_cwe_found": 2,
+        "correct_cwe_rate": 0.5,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 0,
+        "additional_predicted_cwes": 0
+      },
+      "retrieval": {
+        "evaluated": 2,
+        "hit_at_1_count": 2,
+        "hit_at_1": 1,
+        "hit_at_3_count": 2,
+        "hit_at_3": 1,
+        "retrieved_but_not_identified": 0
+      },
+      "latency_ms": {
+        "count": 8,
+        "mean": 57447,
+        "median": 53234,
+        "p95": 88954,
+        "maximum": 88954,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    },
+    "CWE-89": {
+      "planned": 6,
+      "attempted": 6,
+      "unattempted": 0,
+      "completed_valid": 5,
+      "inconclusive": 0,
+      "failed": 1,
+      "confusion": {
+        "TP": 3,
+        "TN": 1,
+        "FP": 1,
+        "FN": 0
+      },
+      "accuracy": 0.8,
+      "precision": 0.75,
+      "recall": 1,
+      "f1": 0.8571428571428571,
+      "specificity": 0.5,
+      "false_positive_rate": 0.5,
+      "validated_report_coverage": 0.8333333333333334,
+      "correct_binary_decision_rate_planned": 0.6666666666666666,
+      "invalid_response_count": 1,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 4,
+        "expected_cwe_found": 3,
+        "correct_cwe_rate": 0.75,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 0,
+        "additional_predicted_cwes": 0
+      },
+      "retrieval": {
+        "evaluated": 3,
+        "hit_at_1_count": 3,
+        "hit_at_1": 1,
+        "hit_at_3_count": 3,
+        "hit_at_3": 1,
+        "retrieved_but_not_identified": 0
+      },
+      "latency_ms": {
+        "count": 6,
+        "mean": 91777,
+        "median": 75164,
+        "p95": 149156,
+        "maximum": 149156,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    },
+    "CWE-94": {
+      "planned": 6,
+      "attempted": 6,
+      "unattempted": 0,
+      "completed_valid": 5,
+      "inconclusive": 0,
+      "failed": 1,
+      "confusion": {
+        "TP": 3,
+        "TN": 2,
+        "FP": 0,
+        "FN": 0
+      },
+      "accuracy": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "specificity": 1,
+      "false_positive_rate": 0,
+      "validated_report_coverage": 0.8333333333333334,
+      "correct_binary_decision_rate_planned": 0.8333333333333334,
+      "invalid_response_count": 1,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 4,
+        "expected_cwe_found": 3,
+        "correct_cwe_rate": 0.75,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 0,
+        "additional_predicted_cwes": 0
+      },
+      "retrieval": {
+        "evaluated": 3,
+        "hit_at_1_count": 3,
+        "hit_at_1": 1,
+        "hit_at_3_count": 3,
+        "hit_at_3": 1,
+        "retrieved_but_not_identified": 0
+      },
+      "latency_ms": {
+        "count": 6,
+        "mean": 71344.5,
+        "median": 67925,
+        "p95": 102082,
+        "maximum": 102082,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    },
+    "CWE-502": {
+      "planned": 5,
+      "attempted": 5,
+      "unattempted": 0,
+      "completed_valid": 5,
+      "inconclusive": 0,
+      "failed": 0,
+      "confusion": {
+        "TP": 0,
+        "TN": 2,
+        "FP": 3,
+        "FN": 0
+      },
+      "accuracy": 0.4,
+      "precision": 0,
+      "recall": null,
+      "f1": null,
+      "specificity": 0.4,
+      "false_positive_rate": 0.6,
+      "validated_report_coverage": 1,
+      "correct_binary_decision_rate_planned": 0.4,
+      "invalid_response_count": 0,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 0,
+        "expected_cwe_found": 0,
+        "correct_cwe_rate": null,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 0,
+        "additional_predicted_cwes": 0
+      },
+      "retrieval": {
+        "evaluated": 0,
+        "hit_at_1_count": 0,
+        "hit_at_1": null,
+        "hit_at_3_count": 0,
+        "hit_at_3": null,
+        "retrieved_but_not_identified": 0
+      },
+      "latency_ms": {
+        "count": 5,
+        "mean": 78823.4,
+        "median": 81326,
+        "p95": 106209,
+        "maximum": 106209,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    },
+    "CWE-798": {
+      "planned": 10,
+      "attempted": 10,
+      "unattempted": 0,
+      "completed_valid": 6,
+      "inconclusive": 0,
+      "failed": 4,
+      "confusion": {
+        "TP": 3,
+        "TN": 3,
+        "FP": 0,
+        "FN": 0
+      },
+      "accuracy": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "specificity": 1,
+      "false_positive_rate": 0,
+      "validated_report_coverage": 0.6,
+      "correct_binary_decision_rate_planned": 0.6,
+      "invalid_response_count": 3,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 5,
+        "expected_cwe_found": 3,
+        "correct_cwe_rate": 0.6,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 0,
+        "additional_predicted_cwes": 1
+      },
+      "retrieval": {
+        "evaluated": 3,
+        "hit_at_1_count": 3,
+        "hit_at_1": 1,
+        "hit_at_3_count": 3,
+        "hit_at_3": 1,
+        "retrieved_but_not_identified": 0
+      },
+      "latency_ms": {
+        "count": 10,
+        "mean": 79207.8,
+        "median": 58386,
+        "p95": 149464,
+        "maximum": 149464,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    }
+  },
+  "by_language": {
+    "go": {
+      "planned": 2,
+      "attempted": 2,
+      "unattempted": 0,
+      "completed_valid": 2,
+      "inconclusive": 0,
+      "failed": 0,
+      "confusion": {
+        "TP": 0,
+        "TN": 1,
+        "FP": 1,
+        "FN": 0
+      },
+      "accuracy": 0.5,
+      "precision": 0,
+      "recall": null,
+      "f1": null,
+      "specificity": 0.5,
+      "false_positive_rate": 0.5,
+      "validated_report_coverage": 1,
+      "correct_binary_decision_rate_planned": 0.5,
+      "invalid_response_count": 0,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 0,
+        "expected_cwe_found": 0,
+        "correct_cwe_rate": null,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 0,
+        "additional_predicted_cwes": 0
+      },
+      "retrieval": {
+        "evaluated": 0,
+        "hit_at_1_count": 0,
+        "hit_at_1": null,
+        "hit_at_3_count": 0,
+        "hit_at_3": null,
+        "retrieved_but_not_identified": 0
+      },
+      "latency_ms": {
+        "count": 2,
+        "mean": 57649.5,
+        "median": 45215,
+        "p95": 70084,
+        "maximum": 70084,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    },
+    "java": {
+      "planned": 3,
+      "attempted": 3,
+      "unattempted": 0,
+      "completed_valid": 1,
+      "inconclusive": 0,
+      "failed": 2,
+      "confusion": {
+        "TP": 0,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0
+      },
+      "accuracy": 1,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "specificity": 1,
+      "false_positive_rate": 0,
+      "validated_report_coverage": 0.3333333333333333,
+      "correct_binary_decision_rate_planned": 0.3333333333333333,
+      "invalid_response_count": 1,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 1,
+        "expected_cwe_found": 0,
+        "correct_cwe_rate": 0,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 0,
+        "additional_predicted_cwes": 0
+      },
+      "retrieval": {
+        "evaluated": 0,
+        "hit_at_1_count": 0,
+        "hit_at_1": null,
+        "hit_at_3_count": 0,
+        "hit_at_3": null,
+        "retrieved_but_not_identified": 0
+      },
+      "latency_ms": {
+        "count": 3,
+        "mean": 80140.66666666667,
+        "median": 51195,
+        "p95": 149464,
+        "maximum": 149464,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    },
+    "php": {
+      "planned": 4,
+      "attempted": 4,
+      "unattempted": 0,
+      "completed_valid": 3,
+      "inconclusive": 0,
+      "failed": 1,
+      "confusion": {
+        "TP": 3,
+        "TN": 0,
+        "FP": 0,
+        "FN": 0
+      },
+      "accuracy": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "specificity": null,
+      "false_positive_rate": null,
+      "validated_report_coverage": 0.75,
+      "correct_binary_decision_rate_planned": 0.75,
+      "invalid_response_count": 1,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 4,
+        "expected_cwe_found": 3,
+        "correct_cwe_rate": 0.75,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 0,
+        "additional_predicted_cwes": 1
+      },
+      "retrieval": {
+        "evaluated": 3,
+        "hit_at_1_count": 3,
+        "hit_at_1": 1,
+        "hit_at_3_count": 3,
+        "hit_at_3": 1,
+        "retrieved_but_not_identified": 0
+      },
+      "latency_ms": {
+        "count": 4,
+        "mean": 81618.5,
+        "median": 74122,
+        "p95": 100559,
+        "maximum": 100559,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    },
+    "python": {
+      "planned": 27,
+      "attempted": 27,
+      "unattempted": 0,
+      "completed_valid": 22,
+      "inconclusive": 0,
+      "failed": 5,
+      "confusion": {
+        "TP": 9,
+        "TN": 9,
+        "FP": 3,
+        "FN": 1
+      },
+      "accuracy": 0.8181818181818182,
+      "precision": 0.75,
+      "recall": 0.9,
+      "f1": 0.8181818181818182,
+      "specificity": 0.75,
+      "false_positive_rate": 0.25,
+      "validated_report_coverage": 0.8148148148148148,
+      "correct_binary_decision_rate_planned": 0.6666666666666666,
+      "invalid_response_count": 3,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 13,
+        "expected_cwe_found": 9,
+        "correct_cwe_rate": 0.6923076923076923,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 1,
+        "additional_predicted_cwes": 0
+      },
+      "retrieval": {
+        "evaluated": 10,
+        "hit_at_1_count": 10,
+        "hit_at_1": 1,
+        "hit_at_3_count": 10,
+        "hit_at_3": 1,
+        "retrieved_but_not_identified": 1
+      },
+      "latency_ms": {
+        "count": 27,
+        "mean": 67591.92592592593,
+        "median": 53234,
+        "p95": 120635,
+        "maximum": 149156,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    },
+    "ruby": {
+      "planned": 4,
+      "attempted": 4,
+      "unattempted": 0,
+      "completed_valid": 3,
+      "inconclusive": 0,
+      "failed": 1,
+      "confusion": {
+        "TP": 2,
+        "TN": 0,
+        "FP": 1,
+        "FN": 0
+      },
+      "accuracy": 0.6666666666666666,
+      "precision": 0.6666666666666666,
+      "recall": 1,
+      "f1": 0.8,
+      "specificity": 0,
+      "false_positive_rate": 1,
+      "validated_report_coverage": 0.75,
+      "correct_binary_decision_rate_planned": 0.5,
+      "invalid_response_count": 1,
+      "timeout_count": 0,
+      "cwe_identification": {
+        "eligible_vulnerable": 3,
+        "expected_cwe_found": 2,
+        "correct_cwe_rate": 0.6666666666666666,
+        "wrong_cwe_detection": 0,
+        "missed_vulnerabilities": 0,
+        "additional_predicted_cwes": 0
+      },
+      "retrieval": {
+        "evaluated": 2,
+        "hit_at_1_count": 2,
+        "hit_at_1": 1,
+        "hit_at_3_count": 2,
+        "hit_at_3": 1,
+        "retrieved_but_not_identified": 0
+      },
+      "latency_ms": {
+        "count": 4,
+        "mean": 85519,
+        "median": 75164,
+        "p95": 102082,
+        "maximum": 102082,
+        "retrieval": null,
+        "inference": null
+      },
+      "observed_token_usage": null
+    }
+  }
+}

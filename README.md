@@ -4,6 +4,10 @@ Security Reviewer is a COSC 661 project that flags potential weaknesses in sourc
 
 The index covers CWE-22, CWE-78, CWE-89, CWE-94, CWE-502, and CWE-798. The prepared documents and embeddings are included.
 
+## Testing
+
+The [Testing package](Testing/README.md) contains all 40 reviewed test cases and their source and license notices. `quantitative-results/manifest.json` records the local 14B run configuration, `summary.json` contains the calculated metrics, and `report.md` presents those results for readers. `failure-examples.md` explains the observed false positives, false negative, invalid reports, and context-limit failures.
+
 Install [Node.js 26+](https://nodejs.org/en/download) and [Ollama](https://ollama.com/download). Start the Ollama app or run `ollama serve` in a separate terminal. From the repository root, run:
 
 ```sh

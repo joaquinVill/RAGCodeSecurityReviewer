@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-11-30-qwen14b-local",
+  "label": "local 14B results",
+  "mode": "all",
+  "status": "complete",
+  "created_at": "2026-11-30T18:51:57.846Z",
+  "completed_at": "2026-11-30T19:39:27.729Z",
+  "dataset": {
+    "path": "dataset-repair/samples.jsonl",
+    "sha256": "4baa4beecdb7ae93dd53407b86471bff4ee8b30544f436426b91647dbe5aefb4",
+    "records": 40
+  },
+  "git": {
+    "revision": "f7a1245d93ca4d19c9d50921a276b1c5d57153d6",
+    "dirty_status": "M .DS_Store\n?? Security-Reviewer-Presentation.pptx\n?? local-evaluation-plan.md\n?? possible-questions.md\n?? presentation-reqs.png\n?? presentation/\n?? reports/local-evaluation/\n?? scripts/local-evaluation.mjs\n?? test.py\n?? tests/local-evaluation.test.mjs"
+  },
+  "models": {
+    "analysis": {
+      "name": "qwen2.5-coder:14b",
+      "digest": "9ec8897f747e246e970bc5cfdda85d22f1123dc2e3d34978a010a75968716849",
+      "quantization": "Q4_K_M"
+    },
+    "embedding": {
+      "name": "qwen3-embedding:0.6b",
+      "digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+      "quantization": "Q8_0"
+    }
+  },
+  "runtime": {
+    "ollama_version": "0.40.13",
+    "api_health": {
+      "status": "ok",
+      "max_code_bytes": 12000,
+      "supported_languages": [
+        {
+          "value": "python",
+          "label": "Python"
+        },
+        {
+          "value": "go",
+          "label": "Go"
+        },
+        {
+          "value": "javascript",
+          "label": "JavaScript"
+        },
+        {
+          "value": "typescript",
+          "label": "TypeScript"
+        },
+        {
+          "value": "java",
+          "label": "Java"
+        },
+        {
+          "value": "c",
+          "label": "C"
+        },
+        {
+          "value": "cpp",
+          "label": "C++"
+        },
+        {
+          "value": "php",
+          "label": "PHP"
+        },
+        {
+          "value": "ruby",
+          "label": "Ruby"
+        }
+      ],
+      "llm": {
+        "provider": "ollama",
+        "model": "qwen2.5-coder:14b",
+        "verification": "available"
+      },
+      "ollama": {
+        "reachable": true,
+        "analysis_model": "qwen2.5-coder:14b",
+        "embedding_model": "qwen3-embedding:0.6b",
+        "analysis_model_available": true,
+        "embedding_model_available": true,
+        "embedding_digest_matches_index": true
+      },
+      "rag": {
+        "ready": true,
+        "document_count": 6
+      }
+    }
+  },
+  "pipeline": {
+    "prompt_version": "multilanguage-security-review-v3",
+    "prompt_implementation_sha256": "a10e4e1effedf34ce76a40f7cea9ba643f129697e8dd043a326a09e5046920b7",
+    "index_sha256": "3fe7183c523e27eba67fe189fb76c5d62b0769c3c7d60225fcdd945eb8fbf420",
+    "index_input_sha256": "21ba79fb7bf2b084244ef8697ecb3225841dc00eaa2c3f607cc85cdb1e4ce3b3",
+    "retrieval_top_k": 3,
+    "retrieval_query_format": "cwe-query-v1",
+    "request_fields": [
+      "language",
+      "code"
+    ],
+    "sequential_concurrency": 1
+  },
+  "settings": {
+    "context_length": 32768,
+    "max_output_tokens": 2048,
+    "temperature": 0,
+    "seed": 0,
+    "ollama_timeout_ms": 300000
+  },
+  "isolation": {
+    "api_origin": "http://127.0.0.1:3098",
+    "ollama_origin": "http://127.0.0.1:11435",
+    "llm_provider": "ollama",
+    "ollama_no_cloud": true,
+    "groq_credentials_present": false,
+    "external_network": "no independent OS-level egress firewall verified; inference endpoints and observed requests were loopback-only",
+    "azure_configured": false
+  },
+  "hardware": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "model": "Mac17,3",
+    "memory_gib": 24
+  },
+  "baseline": {
+    "bandit": {
+      "status": "unavailable",
+      "reason": "bandit executable not installed; no download authorized"
+    }
+  },
+  "lock": {
+    "runtime": "0.40.13",
+    "analysis_digest": "9ec8897f747e246e970bc5cfdda85d22f1123dc2e3d34978a010a75968716849",
+    "embedding_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d"
+  }
+}
