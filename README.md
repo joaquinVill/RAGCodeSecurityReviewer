@@ -1,5 +1,7 @@
 # Security Reviewer
 
+[Live deployment](https://security-reviewer.belgiumcentral.cloudapp.azure.com/)
+
 Security Reviewer is a COSC 661 project that flags potential weaknesses in source code. A local Qwen2.5-Coder model drafts findings. The app embeds those findings, retrieves the three closest MITRE CWE documents by cosine similarity, and gives the model that evidence for a second pass. The Express API validates the model's citations and line references before showing the report in the React editor. Submitted code stays local and is treated as text. Findings and suggested fixes require review.
 
 The index covers CWE-22, CWE-78, CWE-89, CWE-94, CWE-502, and CWE-798. The prepared documents and embeddings are included.
